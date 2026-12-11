@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asjid Haider – Frontend Developer, QA Tester & Security Learner</title>
+<meta name="description" content="Portfolio of Asjid Haider, a Computer Science student in Karachi working on frontend development, test automation and cybersecurity.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#home">Asjid Haider</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Open menu"><span></span><span></span></button>
+</header>
+
+<aside class="sidebar" id="sidebar">
+  <div class="side-inner">
+    <a class="brand big" href="#home">Asjid<br>Haider</a>
+    <p class="status"><i></i>Open to junior roles</p>
+    <nav aria-label="Main">
+      <a href="#home" data-s="home">Home</a>
+      <a href="#about" data-s="about">About</a>
+      <a href="#skills" data-s="skills">Skills</a>
+      <a href="#experience" data-s="experience">Experience</a>
+      <a href="#projects" data-s="projects">Projects</a>
+      <a href="#education" data-s="education">Education</a>
+      <a href="#certifications" data-s="certifications">Certifications</a>
+      <a href="#contact" data-s="contact">Contact</a>
+    </nav>
+    <div class="side-links">
+      <a href="https://github.com/asjidalip" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/asjidhaider/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</aside>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>I build clean web interfaces, then I try to break them.</h1>
+      <p class="lead">Computer Science student from Karachi. I write frontend code, automate browser tests with Playwright, and study how attackers think so I can help defend against them.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <button class="btn" id="cvBtn" type="button">Get my CV</button>
+        <a class="btn ghost" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <div class="photo"><img src="assets/profile.jpg" alt="Asjid Haider in a white shirt, standing outdoors" width="800" height="1000" fetchpriority="high"></div>
+      <figcaption>
+        <div><small>Degree</small><b>BSCS, 2027</b></div>
+        <div><small>Focus</small><b>QA · SOC · Web</b></div>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p class="lead">I'm studying Computer Science at Mohammad Ali Jinnah University, Karachi (expected 2027). I like work where quality and safety matter: interfaces that behave well, tests that catch bugs early, and networks that hold up under inspection.</p>
+    <div class="grid two">
+      <article class="card"><h3>Frontend</h3><p>Responsive, accessible interfaces built with HTML, CSS and JavaScript.</p></article>
+      <article class="card"><h3>Testing</h3><p>Manual and automated QA with Playwright, Page Object Model and cross-browser checks.</p></article>
+      <article class="card"><h3>Security</h3><p>Packet analysis, vulnerability assessment and SOC fundamentals.</p></article>
+      <article class="card"><h3>Learning</h3><p>Internships and certifications across web, QA and cybersecurity.</p></article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <div><dt>Programming</dt><dd><span>Python</span><span>JavaScript</span><span>SQL</span></dd></div>
+      <div><dt>Frontend</dt><dd><span>HTML</span><span>CSS</span><span>React.js</span></dd></div>
+      <div><dt>Backend</dt><dd><span>Node.js</span></dd></div>
+      <div><dt>Testing</dt><dd><span>Manual testing</span><span>Playwright</span><span>Web UI automation</span><span>Page Object Model</span></dd></div>
+      <div><dt>Security</dt><dd><span>Nmap</span><span>Wireshark</span><span>Kali Linux</span><span>Vulnerability assessment</span><span>Security fundamentals</span></dd></div>
+      <div><dt>Other</dt><dd><span>Git</span><span>JSON</span><span>Problem solving</span></dd></div>
+    </dl>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ol class="timeline">
+      <li>
+        <time>Jul – Sep 2026</time>
+        <h3>ISPR Internship Program</h3>
+        <p class="org">Inter Services Public Relations</p>
+        <ul><li>Completed the ISPR internship program.</li><li>Gained exposure to professional practice, organizational communication and workplace activities.</li></ul>
+      </li>
+      <li>
+        <time>Jul – Sep 2025</time>
+        <h3>Web Development Intern</h3>
+        <p class="org">XPACE Technologies Pvt. Ltd.</p>
+        <ul><li>Three-month internship focused on web development.</li><li>Applied web skills to practical project tasks.</li><li>Worked both independently and in a team.</li></ul>
+      </li>
+      <li>
+        <time>Feb – Mar 2025</time>
+        <h3>Cyber Security Intern</h3>
+        <p class="org">Arch Technologies</p>
+        <ul><li>Two-month internship in cybersecurity.</li><li>Hands-on exposure to security practice.</li><li>Assisted on security-related projects.</li></ul>
+      </li>
+    </ol>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="project">
+      <div class="shot term" aria-hidden="true">
+        <div class="term-bar"><i></i><i></i><i></i><span>playwright test</span></div>
+        <p class="ok">tests/auth.spec.js</p>
+        <p class="ok">tests/cart.spec.js</p>
+        <p class="ok">tests/search.spec.js</p>
+        <p class="ok">tests/contact.spec.js</p>
+        <p class="dim">14 features · 3 browsers</p>
+      </div>
+      <div class="p-body">
+        <h3>Playwright automation: Automation Exercise</h3>
+        <p>Automated an e-commerce practice site end to end using Playwright and JavaScript.</p>
+        <button class="more" id="moreBtn" type="button" aria-expanded="false" aria-controls="features">Show 14 covered features</button>
+        <ul class="tags features" id="features" hidden>
+          <li>User authentication</li><li>Signup and login</li><li>Product search</li><li>Product details</li><li>Shopping cart</li><li>Categories</li><li>Contact form</li><li>Subscription</li><li>Validation scenarios</li><li>Page Object Model</li><li>JSON test data</li><li>Fixtures and hooks</li><li>Screenshots and reporting</li><li>Cross-browser runs</li>
+        </ul>
+        <ul class="tags"><li>Playwright</li><li>JavaScript</li><li>Node.js</li><li>POM</li><li>JSON</li><li>Allure</li></ul>
+        <a class="link" href="https://github.com/asjidalip" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+    </article>
+    <article class="project">
+      <img src="assets/chat-app.png" alt="Real-time chat application preview" loading="lazy">
+      <div class="p-body">
+        <h3>Real-time chat application</h3>
+        <p>A chat app with a React.js frontend and a Node.js backend, focused on a responsive interface and fast client-server messaging.</p>
+        <ul class="tags"><li>React.js</li><li>Node.js</li><li>JavaScript</li></ul>
+        <a class="link" href="https://github.com/asjidalip" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card edu">
+      <div><h3>BS Computer Science</h3><p>Mohammad Ali Jinnah University, Karachi</p></div>
+      <span>2023 – 2027 (expected)</span>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul class="certs">
+      <li><b>Cyber Security (CEH, CHFI)</b>NAVTTC, Mohammad Ali Jinnah University</li>
+      <li><b>Foundations of Cybersecurity</b>Google / Coursera</li>
+      <li><b>Introduction to Cybersecurity</b>Cisco Networking Academy</li>
+      <li><b>Networking Basics</b>Cisco Networking Academy</li>
+      <li><b>Cyber Security</b>Hex Softwares Pvt. Ltd.</li>
+      <li><b>Python Programming</b>DecodeLabs Virtual Internship</li>
+      <li><b>SOC (Security Operations Center)</b>Zynex Solutions</li>
+      <li><b>Frontend Development</b>Coursera</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Let's work together</h2>
+    <p class="lead">Open to junior cybersecurity, SOC analyst, software testing and frontend roles.</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <a href="mailto:asjidalip@gmail.com"><small>Email</small>asjidalip@gmail.com</a>
+        <a href="tel:03063082844"><small>Phone</small>0306-3082844</a>
+        <a href="https://github.com/asjidalip" target="_blank" rel="noopener"><small>GitHub</small>github.com/asjidalip</a>
+        <a href="https://linkedin.com/in/asjidhaider/" target="_blank" rel="noopener"><small>LinkedIn</small>linkedin.com/in/asjidhaider</a>
+      </div>
+      <form id="form" class="card" novalidate>
+        <label>Name<input name="name" required autocomplete="name"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        <label>Subject<input name="subject" required></label>
+        <label>Message<textarea name="message" rows="4" required></textarea></label>
+        <button class="btn primary" type="submit">Send by email</button>
+        <p id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>© 2026 Asjid Haider. <a href="#home">Back to top</a></footer>
+</main>
+
+<div class="modal" id="cvModal" role="dialog" aria-modal="true" aria-labelledby="cvTitle" hidden>
+  <div class="modal-box">
+    <button class="close" id="cvClose" type="button" aria-label="Close">×</button>
+    <h3 id="cvTitle">Curriculum Vitae</h3>
+    <p>Web development and cybersecurity internships, a Playwright POM automation suite, a real-time chat app and 8 certifications. Ask by email and I will send the full PDF.</p>
+    <a class="btn primary" href="mailto:asjidalip@gmail.com?subject=Request%20for%20CV%20PDF">Request CV by email</a>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
